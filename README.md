@@ -7,8 +7,8 @@
 ---
 
 ### 🚀 About Me
-- 💼 **Software Engineer at [Elepzia](#)**
-- 👨‍💻 **Tech Lead @ Hackini**
+- 💼 **Software Engineer at [Elepzia](https://www.linkedin.com/company/elepzia)**
+- 👨‍💻 **Tech Lead at [Hackini](https://www.linkedin.com/company/hackini)**
 - 💡 Passionate about **AI, Cloud, and DevSecOps**
 - ⚙️ Experienced in **Azure Cloud, CI/CD Pipelines, and Scalable Systems**
 - 🎯 Focused on **Full-Stack Web & Cross-Platform Mobile Apps**
