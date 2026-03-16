@@ -7,7 +7,7 @@
 ---
 
 ### 🚀 About Me
-- 💼 **Software Engineer at [Elepzia](https://www.linkedin.com/company/elepzia)**
+- 💼 **Software Engineer at [Prospecter](https://www.linkedin.com/company/prospecterai)**
 - 👨‍💻 **Tech Lead at [Hackini](https://www.linkedin.com/company/hackini)**
 - 💡 Passionate about **AI, Cloud, and DevSecOps**
 - ⚙️ Experienced in **Azure Cloud, CI/CD Pipelines, and Scalable Systems**
