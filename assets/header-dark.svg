@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340">
+<title>Mohamed Habib Allah Bibani — AI engineer, software architect and SaaS founder</title>
+<desc>Architecture decisions flow into coding agents in Avylo. Candidate evidence flows into a recruiter decision in Peaxis.</desc>
+<defs>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+    <path d="M22 0H0V22" fill="none" stroke="#2b3748" stroke-opacity=".46"/>
+  </pattern>
+  <linearGradient id="fade" x1="0" x2="1">
+    <stop stop-color="#0d1420" stop-opacity="0"/>
+    <stop offset=".75" stop-color="#0d1420" stop-opacity=".8"/>
+    <stop offset="1" stop-color="#0d1420"/>
+  </linearGradient>
+</defs>
+<rect width="1100" height="340" rx="18" fill="#0d1420"/>
+<rect x="1" y="1" width="1098" height="338" rx="17" fill="url(#grid)" opacity=".7"/>
+<path d="M730 1h352a17 17 0 0 1 17 17v304a17 17 0 0 1-17 17H735Z" fill="#141e2d"/>
+<path d="M730 1 735 339" stroke="#344254"/>
+<g font-family="Inter,Arial,sans-serif">
+  <text x="39" y="44" font-size="15" font-weight="700" letter-spacing="2.2" fill="#aab6c7">TUNIS, TUNISIA  /  ENGINEERING &amp; PRODUCT</text>
+  <text x="37" y="118" font-size="51" font-weight="750" letter-spacing="-1.4" fill="#f5f7fb">Mohamed Habib Allah</text>
+  <text x="37" y="177" font-size="53" font-weight="780" letter-spacing="-1.8" fill="#f5f7fb">Bibani</text>
+  <rect x="39" y="201" width="54" height="4" rx="2" fill="#78e0cf"/>
+  <text x="39" y="244" font-size="22" font-weight="700" fill="#f5f7fb">AI ENGINEER</text>
+  <circle cx="185" cy="237" r="3" fill="#aab6c7"/>
+  <text x="201" y="244" font-size="22" font-weight="700" fill="#f5f7fb">SOFTWARE ARCHITECT</text>
+  <text x="39" y="284" font-size="22" font-weight="650" fill="#aab6c7">SAAS FOUNDER  /  AI PRODUCTS IN PRODUCTION</text>
+  <text x="773" y="39" font-size="15" font-weight="700" letter-spacing="1.7" fill="#aab6c7">PRODUCTS / ENGINEERING</text>
+
+  <rect x="771" y="60" width="292" height="111" rx="10" fill="#1a2535" stroke="#344254"/>
+  <text x="965" y="112" font-size="16" font-weight="650" fill="#f5f7fb">Code</text>
+  <circle cx="790" cy="81" r="5" fill="#b59aff"/>
+  <text x="804" y="85" font-size="14" font-weight="750" letter-spacing="1.1" fill="#b59aff">AVYLO</text>
+  <text x="789" y="112" font-size="17" font-weight="650" fill="#f5f7fb">Brief</text>
+  <path d="M850 108h24m-7-6 7 6-7 6" fill="none" stroke="#b59aff" stroke-width="2"/>
+  <text x="883" y="112" font-size="16" font-weight="650" fill="#f5f7fb">Model</text>
+  <path d="M940 108h20m-7-6 7 6-7 6" fill="none" stroke="#b59aff" stroke-width="2"/>
+
+
+  <rect x="771" y="184" width="292" height="111" rx="10" fill="#1a2535" stroke="#344254"/>
+  <circle cx="790" cy="205" r="5" fill="#78e0cf"/>
+  <text x="804" y="209" font-size="14" font-weight="750" letter-spacing="1.1" fill="#78e0cf">PEAXIS</text>
+  <text x="789" y="237" font-size="17" font-weight="650" fill="#f5f7fb">Application</text>
+  <path d="M874 233h22m-7-6 7 6-7 6" fill="none" stroke="#78e0cf" stroke-width="2"/>
+  <text x="905" y="237" font-size="16" font-weight="650" fill="#f5f7fb">Evidence</text>
+  <path d="M972 233h18m-7-6 7 6-7 6" fill="none" stroke="#78e0cf" stroke-width="2"/>
+  <text x="995" y="237" font-size="16" font-weight="650" fill="#f5f7fb">People</text>
+
+</g>
+<rect x=".5" y=".5" width="1099" height="339" rx="17.5" fill="none" stroke="#344254"/>
+</svg>
