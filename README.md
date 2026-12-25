@@ -1,29 +1,37 @@
-# Mohamed Habib Allah Bibani
+# Software that shows its work
 
-**Software engineer & SaaS founder · Tunis, Tunisia**
+**Mohamed Habib Allah Bibani**\
+Software engineer, architect & SaaS founder · Tunis, Tunisia
 
-I design multi-tenant SaaS and build AI systems that let people see the evidence behind a recommendation.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/decision-paths-dark.png">
+  <img src="assets/decision-paths-light.png" alt="Two product workflows. Avylo AI connects requirements to architecture and code. Peaxis connects applications to evidence and human review.">
+</picture>
 
 ## What I’m building
 
 ### [Avylo AI](https://avyloai.com/)
 
-Engineering context for software teams and AI coding agents. Avylo connects requirements and architecture decisions to a living system model and makes that context available to coding agents through the Model Context Protocol (MCP). The team won the CSTAM Expo pitch competition, earning a Medianet incubation opportunity and access to Startup Village.
+When a coding agent changes a system, it should know why the system was designed that way. Avylo links requirements and architecture decisions to a living system model and gives coding agents access to that context through the Model Context Protocol (MCP).
+
+Avylo won the CSTAM Expo pitch competition and earned a Medianet incubation opportunity and access to Startup Village.
 
 ### [Peaxis](https://peaxis.com/)
 
-AI-native recruiting software. Peaxis brings job posts, applications, and team feedback into one workflow, with AI-assisted assessments linked to source evidence recruiters can review.
+When AI assesses a job application, recruiters should be able to inspect what it based that assessment on. Peaxis brings applications and team feedback into one hiring workflow, with AI-assisted assessments linked to evidence recruiters can review.
 
 ## Engineering leadership at IEEE Tunisia
 
-As New Initiatives Coordinator for the Technical Activities Committee, I served as General Coordinator of the [2026 Summer Internship & Mentorship Program](https://events.vtools.ieee.org/m/585763). The program received **610+ applications** from **30+ universities and higher-education institutions** and created **41 internship opportunities** with **five industry partners**.
+As New Initiatives Coordinator on the Technical Activities Committee, I served as General Coordinator of the [2026 Summer Internship & Mentorship Program](https://events.vtools.ieee.org/m/585763).
 
-I led development of the IEEE Units Accounting Platform, including its NestJS backend, role-based access across IEEE units, and deployment. The platform centralizes expense requests, balances, and reporting. I also mentored the team behind IEEE TalentHub. [Accounting platform workshop](https://2025-tsyp.ieee.tn/) · [Internship showcase](https://wieils.ieee.org/2026-tunisia/program/parallel-workshop/)
+> **610+ applications** from **30+ universities and higher-education institutions**. **41 internship opportunities** across **five industry partners**.
+
+I led the IEEE Units Accounting Platform’s development, including its NestJS backend, role-based access, and deployment. It gives IEEE units one place to track expenses, balances, and reports. I also mentored the IEEE TalentHub team. [Accounting workshop](https://2025-tsyp.ieee.tn/) · [Internship showcase](https://wieils.ieee.org/2026-tunisia/program/parallel-workshop/)
 
 ## Selected engineering work
 
-- **Hackini and Prospecter.** Led engineering for a hackathon platform at Hackini and worked on AI pipelines for lead discovery and enrichment at Prospecter. [IEEE speaker bio](https://2025-sdc.ieee.tn/program/technical-challenge/speakers/)
-- **[Omarchy Developer Workspace](https://github.com/GitHackerz/omarchy-developer-workspace).** Built a Quickshell panel that launches AI coding tools in the right project folder and shows Docker containers and listening ports in the same workspace.
-- **[MissionLab](https://github.com/GitHackerz/MissionLab).** Built the interactive Three.js habitat for a team-built Mars training simulator. The habitat equipment reflects the simulation state, so trainees can see the effects of their decisions.
+- **[Omarchy Developer Workspace](https://github.com/GitHackerz/omarchy-developer-workspace).** I built a Quickshell panel that launches AI coding tools in the right project folder and shows Docker containers and listening ports alongside it.
+- **[MissionLab](https://github.com/GitHackerz/MissionLab).** I built the Three.js habitat for our team’s Mars simulator. Equipment in the habitat reflects the simulation state, so trainees can see what their decisions change.
+- **Hackini and Prospecter.** I led engineering for Hackini’s hackathon platform and worked on AI pipelines for lead discovery and enrichment at Prospecter. [IEEE speaker bio](https://2025-sdc.ieee.tn/program/technical-challenge/speakers/)
 
 Open to international software engineering and technical leadership opportunities. [LinkedIn](https://tn.linkedin.com/in/habib-bibani)
